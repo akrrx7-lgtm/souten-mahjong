@@ -939,7 +939,7 @@ if(!has&&w.MutationObserver){function sync(){var f=d.getElementById('front'),a=d
                     tag('event', 'game_play_mahjong', {
                         send_to: id, game_id: 'mahjong', play_mode: mode,
                         play_action: action, match_format: format
-                    });
+                    });;try{if(location.protocol==='https:'&&location.hostname==='akrrx7-lgtm.github.io'&&!window['ga-disable-G-PD1WJ5QZM0'])tag('event','els_game_play',{send_to:id,game_name:"蒼天麻雀",game_id:"mahjong",game_category:"メインゲーム",play_action:action})}catch(_){}
                 } catch (_) {}
             }
             function online(session, mode, format) {
